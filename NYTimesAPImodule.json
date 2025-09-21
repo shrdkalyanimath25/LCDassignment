@@ -1,0 +1,23 @@
+{
+  "name": "NYTimesAPImodule",
+  "type": "api",
+  "method": "POST",
+  "url": "https://httpbin.org/post",
+  "headers": {
+    "Content-Type": "application/json",
+    "appId": "biizep",
+    "appKey": "dibogezrelsss1ivbqcu",
+    "transactionid": "{$.InputValidation.headers.transactionid}"
+  },
+  "body": {
+    "newField0": "{$.InputValidation.schema.newField0}"
+  },
+  "timeout": 25000,
+  "expectedStatusCodes": [200],
+  "responseSchema": {
+    "json": true
+  },
+  "apiVendorName": "Mock Server",
+  "apiVendorDoc": "https://httpbin.org/",
+  "costPerApiCall": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ResponseBuilder",
+  "type": "response",
+  "statusCode": 200,
+  "body": {
+    "status": "success",
+    "statusCode": "200",
+    "message": "Workflow executed successfully",
+    "apiResponse": "{$.NYTimesAPImodule}"
+  }
+}
